@@ -62,7 +62,7 @@ body {
     align-items: center !important;
     justify-content: flex-end !important;
     flex-direction: row !important;
-    gap: 5rem !important;
+    gap: 10rem !important;
     max-width: 100% !important;
     width: 100% !important;
     padding-right: 10rem !important;
